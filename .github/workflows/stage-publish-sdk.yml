@@ -41,10 +41,8 @@ jobs:
         with:
           # No registry-url: it makes setup-node write an .npmrc and export a placeholder
           # NODE_AUTH_TOKEN; trusted publishing wants no token. npm defaults to npmjs.org.
+          # Node 24 bundles npm >= 11.5.1, which trusted publishing requires.
           node-version: 24
-      # npm trusted publishing (OIDC) requires npm >= 11.5.1.
-      - name: Update npm
-        run: npm install -g npm@11 && npm --version
 
       - name: Calculate tag
         id: tag

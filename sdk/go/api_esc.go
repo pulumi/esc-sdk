@@ -20,7 +20,7 @@ import (
 	"strings"
 )
 
-const userAgent = "esc-sdk/go/0.14.0-dev.0"
+const userAgent = "esc-sdk/go/v0.14.1-rc.1"
 
 
 // EscAPIService EscAPI service
